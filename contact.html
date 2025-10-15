@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger</title>
+
+   <link rel="stylesheet" href="assets/css-files/style.css">
+<link rel="stylesheet" href="assets/css-files/contact.css">
+
+
+    <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+
+<!-- font awesome icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- favicon icon -->
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="assets/favicon/site.webmanifest">
+
+
+
+</head>
+<body>
+ <header>
+    <div class="header-top">
+        <h1 class="logo"><a href="index.html">Burger</a></h1>
+        <div class="hamburger-menu" id="hamburger-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <nav id="main-nav">
+        <ul class="nav-list" id="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li class="dropdown-menu">
+                <a href="#">Pages &#9662;</a>
+                <ul class="dropdown-content">
+                    <li><a href="#">Reservation</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">404 page</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Single Post</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <button class="cta-header-button">Order Now</button>
+</header>
+
+
+<section class="contact-us-section">
+  <h2>Contact us</h2>
+  <hr>
+  <p>
+    We'd love to hear from you! Whether you have a question about our menu, want to provide feedback, or need assistance with an order, our team is here to help. Reach out to us via phone, email, or by filling out the contact form below. We aim to respond to all inquiries within 24 hours. Thank you for choosing Burger – we look forward to serving you!
+  </p>
+</section>
+
+
+<section class="info-and-form-section">
+  <div class="info-container">
+    <h2>Get Closer</h2>
+    <hr class="info-hr">
+    <p>
+      Find us at our central location in Bali, reach out by phone or email, or connect with us on social media. We're open daily from 10:00 AM to 10:00 PM. For quick assistance, fill out our contact form and our team will get back to you soon!
+    </p>
+    <ul class="contact-details-list">
+      <li>
+        <i class="fas fa-map-marker-alt"></i>
+        <strong>Location:</strong>
+        Jl. Pantai Kuta No.34, Badung, Bali
+      </li>
+      <li>
+        <i class="fas fa-envelope"></i>
+        <strong>Email:</strong>
+        contact@burgry.com
+      </li>
+      <li>
+        <i class="fas fa-phone"></i>
+        <strong>Phone:</strong>
+        +62831-2864-3491
+      </li>
+      <li>
+        <i class="fas fa-clock"></i>
+        <strong>Open Hour:</strong>
+        10.00 am - 09.00 pm
+      </li>
+    </ul>
+    <hr class="socials-hr">
+    <h3>our socials</h3>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+
+  <div class="form-container">
+    <h3>Your details</h3>
+    <form class="contact-form" action="#" method="post">
+      <div class="form-group">
+        <label for="first-name">First Name</label>
+        <input type="text" id="first-name" name="first-name" required>
+      </div>
+      <div class="form-group">
+        <label for="email-address">Email Address</label>
+        <input type="email" id="email-address" name="email-address" required>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required>
+      </div>
+      <div class="form-group">
+        <label for="comment">Comment</label>
+        <textarea id="comment" name="comment" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="submit-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<section class="map-section"></section>
+  <h2 class="h2-map-section">Find Us on the Map</h2>
+  <hr>
+  <div class="map-container" style="width:100%;height:350px;">
+    <iframe
+      src="https://www.google.com/maps?q=Jl.+Pantai+Kuta+No.34,+Badung,+Bali&output=embed"
+      width="100%"
+      height="100%"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<section class="subscribe-to-news">
+  <div class="text-block">
+    <h2>Get Exclusive Update</h2>
+    <p>Subscribe to receive the latest news, special offers, and tasty updates from our burger kitchen.</p>
+  </div>
+
+  <div class="form-controls">
+    <input type="email" name="email" id="email" placeholder="Email" />
+    <button type="submit"><i class="fas fa-paper-plane"></i> Subscribe now</button>
+  </div>
+</section>
+
+
+ <footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h1>burger</h1>
+      <p>Serving up delicious burgers, snacks, and beverages made with fresh ingredients and a passion for great taste. Enjoy quality food, friendly service, and a cozy atmosphere every time you visit.</p>
+    </div>
+
+    <div class="support-links">
+      <h3>Support</h3>
+      <a href="#">FAQ's</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="contact-info">
+      <h3>Phone</h3>
+      <span><i class="fas fa-phone"></i> +62831-2864-349-1</span>
+      <h3>Email</h3>
+      <span><i class="fas fa-envelope"></i> contact@burgry.com</span>
+      <h3>Address</h3>
+      <span><i class="fas fa-map-marker-alt"></i> Jl. Pantai Kuta No. 34, Badung, Bali.</span>
+    </div>
+
+    <div class="footer-socials">
+      <h3>Follow Us</h3>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <hr />
+
+  <div class="footer-bottom">
+    <div class="developer">
+      Burger website by <span><a href="#">Zonofal</a></span>
+    </div>
+    <div class="copyright">
+      &copy; 2025 burger. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

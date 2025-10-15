@@ -1,0 +1,31 @@
+.menu-main {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 32px 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.menu-main h2 {
+    font-size: 2.2rem;
+    color: var(--color-white);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.menu-main hr {
+    border: none;
+    border-top: 2px solid var(--color-yellow);
+    width: 60px;
+    margin: 0 auto 20px auto;
+}
+
+.menu-main p {
+    font-size: 1.15rem;
+    color: var(--color-gray);
+    line-height: 1.7;
+    text-align: center;
+    margin: 0;
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css-files/style.css">
+    <link rel="stylesheet" href="assets/css-files/about.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+          integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon/favicon-16x16.png">
+    <link rel="manifest" href="../favicon/site.webmanifest">
+</head>
+
+<body>
+ <header>
+    <div class="header-top">
+        <h1 class="logo"><a href="index.html">Burger</a></h1>
+        <div class="hamburger-menu" id="hamburger-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <nav id="main-nav">
+        <ul class="nav-list" id="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li class="dropdown-menu">
+                <a href="#">Pages &#9662;</a>
+                <ul class="dropdown-content">
+                    <li><a href="#">Reservation</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">404 page</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Single Post</a></li>
+                </ul>
+            </li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <button class="cta-header-button">Order Now</button>
+</header>
+
+<section class="about-us">
+
+    <div class="about-content">
+        <h2>About Us</h2>
+        <hr>
+        <p>Welcome to Burger! We’re passionate about serving the best burgers in town, using fresh, quality ingredients and bold flavors. Our menu features classic cheeseburgers, gourmet creations, and vegetarian options, plus tasty sides and beverages. Whether you’re dining in or grabbing a quick bite, we’re committed to great food, friendly service, and a memorable experience. Thanks for choosing Burger!</p>
+        
+    </div>
+</section>
+
+
+<section class="message-from-owner">
+    <img src="assets/images/burger-best-section.jpg" alt="">
+    <h2>Good food For your all day good mood</h2>
+    <hr>
+    <p>At Burger, we believe that good food is the key to a great mood. That's why we are dedicated to serving up delicious burgers, snacks, and beverages made with fresh ingredients and a passion for great taste. Whether you're in the mood for a classic cheeseburger or something more adventurous, our menu has something for everyone. We take pride in our quality food, friendly service, and cozy atmosphere, making every visit to Burger a memorable experience. So come on in, grab a bite, and let us help you elevate your mood with our mouth-watering offerings!</p>
+    <img src="assets/images/signature-about.jpg" alt="signature">
+    <h3>George Shaw, CEO</h3>
+</section>
+
+
+<section class="statistics">
+  <div class="stats">
+    <i class="fas fa-calendar-alt"></i>
+    <span class="stat-number" id="years-experience">0</span>
+    <p>Year Experience</p>
+  </div>
+  <div class="stats">
+    <i class="fas fa-hamburger"></i>
+    <span class="stat-number" id="menu-variant">0</span>
+    <p>Menu Variant</p>
+  </div>
+  <div class="stats">
+    <i class="fas fa-store"></i>
+    <span class="stat-number" id="restaurant-branch">0</span>
+    <p>Restaurant Branch</p>
+  </div>
+</section>
+
+ <section class="video">
+    <div class="video-info" id="video-info">
+        <h2>We serve you the best</h2>
+        <hr />
+        <p>
+            Experience mouthwatering burgers, crispy snacks, and refreshing beverages—
+            all crafted with fresh ingredients and served with a smile. Your satisfaction is our top priority.
+        </p>
+        <button id="play-video"><i class="fas fa-play"></i></button>
+    </div>
+
+    <div class="video-embed" id="video-embed">
+    <iframe
+    width="992"
+    height="558"
+    src="https://www.youtube.com/embed/V5w1OGknhlc?autoplay=1&mute=1&loop=1&playlist=V5w1OGknhlc&controls=0&rel=0&playsinline=1"
+    title="The Heavy Hitting Burger - Promo Video"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen
+></iframe>
+
+    </div>
+</section>
+
+
+<section class="team">
+    <h2>Our Best Chef</h2>
+    <hr>
+    <p>
+        Meet the talented chefs behind our mouth-watering burgers! Our team of culinary experts is dedicated to crafting the perfect burger experience, using only the freshest ingredients and innovative techniques to create unique and delicious flavor combinations. From classic cheeseburgers to gourmet creations, our chefs bring their passion and expertise to every dish they prepare. Get to know our team and discover the stories behind the flavors that make our burgers truly special.
+    </p>
+
+    <div class="team-cards">
+    <div class="card-team">
+        <h3>George Shaw</h3>
+        <p>food chef</p>
+        <div class="team-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+    <div class="card-team">
+        <h3>Callum Rose</h3>
+        <p>food chef</p>
+        <div class="team-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+    <div class="card-team">
+        <h3>Tine Bauer</h3>
+        <p>food chef</p>
+        <div class="team-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </div>
+    </div>
+
+</section>
+
+
+<section class="subscribe-to-news">
+  <div class="text-block">
+    <h2>Get Exclusive Update</h2>
+    <p>Subscribe to receive the latest news, special offers, and tasty updates from our burger kitchen.</p>
+  </div>
+
+  <div class="form-controls">
+    <input type="email" name="email" id="email" placeholder="Email" />
+    <button type="submit"><i class="fas fa-paper-plane"></i> Subscribe now</button>
+  </div>
+</section>
+
+
+ <footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h1>burger</h1>
+      <p>Serving up delicious burgers, snacks, and beverages made with fresh ingredients and a passion for great taste. Enjoy quality food, friendly service, and a cozy atmosphere every time you visit.</p>
+    </div>
+
+    <div class="support-links">
+      <h3>Support</h3>
+      <a href="#">FAQ's</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="contact-info">
+      <h3>Phone</h3>
+      <span><i class="fas fa-phone"></i> +62831-2864-349-1</span>
+      <h3>Email</h3>
+      <span><i class="fas fa-envelope"></i> contact@burgry.com</span>
+      <h3>Address</h3>
+      <span><i class="fas fa-map-marker-alt"></i> Jl. Pantai Kuta No. 34, Badung, Bali.</span>
+    </div>
+
+    <div class="footer-socials">
+      <h3>Follow Us</h3>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <hr />
+
+  <div class="footer-bottom">
+    <div class="developer">
+      Burger website by <span><a href="#">Zonofal</a></span>
+    </div>
+    <div class="copyright">
+      &copy; 2025 burger. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>    
